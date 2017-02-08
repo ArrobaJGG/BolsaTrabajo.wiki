@@ -4,5 +4,5 @@ Aquí se detallara el proceso de instalación de la aplicación de la Bolsa de T
 
 1. [Instalación fresca (primera instalación)](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Instalaci%C3%B3n-fresca-(primera-instalaci%C3%B3n))
 
-2. Traslado o recuperación de la aplicación 
+2. [Traslado o recuperación de la aplicación](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Migraci%C3%B3n-o-restauraci%C3%B3n) 
 
