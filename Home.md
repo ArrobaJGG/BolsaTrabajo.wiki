@@ -1,4 +1,4 @@
-# Bienvenido a la Bolsa de Trabajo de la empresa @JGG 
+[Profesor](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Profesor)# Bienvenido a la Bolsa de Trabajo de la empresa @JGG 
 
 Aquí se detallara el proceso de instalación de la aplicación de la Bolsa de Trabajo
 
