@@ -10,4 +10,4 @@ Aquí se detallara el proceso de instalación de la aplicación de la Bolsa de T
 
 4. [Instalacion desde 0 (centos)](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Instalacion-desde-0-(centos))
 
-5. 
+5. [Instalacion desde 0 (windows)](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Instalaci%C3%B3n-desde-0-(windows))
