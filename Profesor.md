@@ -22,6 +22,8 @@ En la imagen aparece el formato en el que se presentan los alumnos.
 
 Editar el perfil les permite a los profesores ver y editar las reseñas del alumno que ha seleccionado.
 
+# Cambiar credenciales
+
 ![imagen cambiar credenciales](http://i.imgur.com/L8emKyw.png)
 
 Boton que redirecciona a una pagina para cambiar de contraseña
