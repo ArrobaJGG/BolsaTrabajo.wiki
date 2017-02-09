@@ -10,6 +10,7 @@ En la pagina principal de la empresa se puede ver un pequeño resumen de todas l
 * **Insertar Oferta** Podemos crear una nueva oferta cumpliendo con los campos.
 Al pasar el ratón por el logotipo negro de arriba se despliega **Editar Perfil**.
 * **Editar Perfil** Accedemos al los datos que tenga la empresa introducidos, en el caso de que no tenga nada insertado, se podrán actualizar dicho campos.
+![empresa](https://farm3.staticflickr.com/2179/32683805431_ca41bc5964_b.jpg)
 
 
 ### Ver Oferta
@@ -19,6 +20,7 @@ También vemos cuatro botones: **Volver**, **Editar oferta**,**Borrar oferta** ,
 * **Volver** Volvemos al resumen de antes nombrado mas arriba.
 * **Editar Oferta** y **Borrar Oferta** hacen las mismas funciones mencionadas arriba.
 * **Ver Apuntados** Este Punto es importante. Aquí podemos ver la lista de los alumnos que han visto y se han apuntado a dicha oferta. Teniendo un control o un contacto con los alumnos.
+![Oferta](https://farm4.staticflickr.com/3751/32806965685_5275c4a2ce_h.jpg)
 
 ### Insertar oferta 
 ***
