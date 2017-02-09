@@ -17,7 +17,7 @@ También vemos cuatro botones: **Volver**, ** Editar oferta **,**Borrar oferta**
 * **Ver Apuntados** Este Punto es importante. Aquí podemos ver la lista de los alumnos que han visto y se han apuntado a dicha oferta. Teniendo un control o un contacto con los alumnos.
 ## Insertar oferta ##
 Vemos un formulario extenso donde encontramos campos para completar. Para poder crear una oferta solo se necesitan dos campos que son **Titulo** y **Resumen**, el resto de campos serian a gusto de la empresa. En la parte inferior hay dos botones: publicar y cancelar. 
-## Editar Oferta ##
+##Editar Oferta##
 Nos saldrá un formulario con campos a completar, como titulo, resumen, nombre de la empresa y algunos campos mas. Los únicos campos obligatorios para poder editar la oferta serian **Titulo** y **Resumen** que no deben quedar vacios. El resto serian campos opcionales. En la parte inferior hay tres botones. **Actualizar**,**cancelar**,**Borrar Oferta**.
 ## Editar Perfil ##
 Tenemos otro formulario mas sencillos con varios campos a completar, que son: **Nombre**,**Cif**,**Telefono**,**Telefono alternativo**, **Nombre de Contacto** y **Logo**.
