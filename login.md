@@ -1,2 +1,2 @@
-1. Nos dirigiremos a nuestro navegador en la url pondremos dominio/BolsaTrabajo/login controler y elegiremos el idioma que queramos pondremos la usuario o contraseña que necesitemos y le daremos a loguearnos como en el ejemplo
+1. Nos dirigiremos a nuestro navegador en la url pondremos dominio/BolsaTrabajo/login_controler y elegiremos el idioma que queramos pondremos la usuario o contraseña que necesitemos y le daremos a loguearnos como en el ejemplo
 ![](https://farm3.staticflickr.com/2311/31987879463_4b297f656f_h.jpg)
