@@ -9,7 +9,7 @@ En la pagina principal de la empresa se puede ver un pequeño resumen de todas l
 Al pasar el ratón por el logotipo negro de arriba se despliega ** Editar Perfil**.
 * **Editar Perfil** Accedemos al los datos que tenga la empresa introducidos, en el caso de que no tenga nada insertado, se podrán actualizar dicho campos.
 
-## Ver Oferta
+### Ver Oferta
 Vemos todos los detalles de la oferta seleccionada. Con todos los campos introducidos al crear la propia oferta.
 También vemos cuatro botones: **Volver**, ** Editar oferta **,**Borrar oferta** , **Ver Apuntados**.
 * **Volver** Volvemos al resumen de antes nombrado mas arriba.
