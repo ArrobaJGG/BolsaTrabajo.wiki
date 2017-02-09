@@ -14,5 +14,6 @@ elegimos apuntarnos y nos apuntara y volveremos a  dominio/BolsaTrabajo/resumen_
 
 Aquí le daremos los parametros que hagan falta como nombre apellido telefono... y le daremos a enviar una vez echo esto volvera a dominio/BolsaTrabajo/resumer_alumno_controller
 
+
 4. Por ultimo pero no menos importante pondremos el cursor encima del monigote de una persona como vemos en la imagen y nos saldrá para desloguearnos .
 ![](https://farm1.staticflickr.com/308/31959159924_9266e40fb1_h.jpg)
