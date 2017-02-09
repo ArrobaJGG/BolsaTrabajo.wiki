@@ -36,3 +36,19 @@ El proceso para dar de baja a profesores y alumnos es el mismo
 3 . Eliminar el idioma, saltara un aviso con el numero de alumnos que perderán el idioma.
 
 4 . Agregar otro idioma.
+
+![imagen cursos familias](http://i.imgur.com/7rd0RMw.png)
+
+Los controles con los iconos de eliminar editar y agregar funcionan igual que en los anteriores casos.
+
+1 . Al clicar sobre cualquiera de las familias aparecieran debajo los cursos asociadas a la familia.
+
+2 . Al clicar sobre la categoría se filtraran por categoría ademas. 
+
+#Backup
+
+![imagen backup](http://i.imgur.com/AxsUgik.png)
+
+1 . Al clicar comenzara la descarga de la base  de datos en formato sql.
+
+2 . Al clicar comenzara la descarga de las imágenes almacenadas en la aplicación con compresión zip
