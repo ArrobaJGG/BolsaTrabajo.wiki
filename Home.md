@@ -14,7 +14,7 @@ Aquí se detallara el proceso de instalación de la aplicación de la Bolsa de T
 
 6. [Alumno](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/alumno)
 
-7. [Login](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/_new)
+7. [Login](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/login)
 
 8. [Empresa](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Empresa/_edit)
 
