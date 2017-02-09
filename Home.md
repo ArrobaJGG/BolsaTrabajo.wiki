@@ -12,10 +12,12 @@ Aquí se detallara el proceso de instalación de la aplicación de la Bolsa de T
 
 5. [Instalacion desde 0 (windows)](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Instalaci%C3%B3n-desde-0-(windows))
 
-6. [Alumno](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/alumno)
+6. [Login](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/login)
 
-7. [Login](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/login)
+7. [Alumno](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/alumno)
 
 8. [Empresa](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Empresa/_edit)
 
-9. [Administrador](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/administrador/_edit)
+9. [Profesor](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Empresa/_edit)
+
+10. [Administrador](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/administrador/_edit)
