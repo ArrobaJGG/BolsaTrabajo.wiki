@@ -14,4 +14,4 @@
 
 8. Ejecutar en un navegador web dominio de la aplicación/BolsaTrabajo/migrate y después dominio de la aplicación/BolsaTrabajo/test/llenar_base_datos_test en la cual se creara el administrador
 
-9. Entrar en la pagina tudomini/BolsaTrabajo/login_controller con el usuario: administrador@hotmail.com pasw: administrador
+9. Entrar en la pagina tudominio/BolsaTrabajo/login_controller con el usuario: administrador@hotmail.com pasw: administrador
