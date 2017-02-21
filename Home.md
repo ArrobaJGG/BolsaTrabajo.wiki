@@ -21,3 +21,5 @@ Aquí se detallara el proceso de instalación de la aplicación de la Bolsa de T
 9. [Profesor](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Profesor)
 
 10. [Administrador](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/administrador)
+
+11. [Instalador](https://github.com/ArrobaJGG/BolsaTrabajo/wiki/Instalador(aplicaci%C3%B3n))
