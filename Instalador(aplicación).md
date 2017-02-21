@@ -1,3 +1,6 @@
+creamos una base de datos con un nombre
+y un usuario que le otorge todos los privilegios a esa tabla
+
 1. Nos iremos a dominio/BolsaTrabajo/Instalacion y rellenaremos los campos
 usuario = usuario de la base de datos con los todos los privilegios en la base de datos
 contraseña  =  contraseña del usuario de la base de datos
