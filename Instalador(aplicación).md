@@ -1,5 +1,8 @@
-creamos una base de datos con un nombre
-y un usuario que le otorge todos los privilegios a esa tabla
+Colocarte en el carpeta raíz del servidor, clonar del git hub o introducir a través de ftp
+
+Crear una base de datos llamada bolsa_trabajo
+
+Crear en la base de datos un usuario que tenga todos los permisos en bolsa_trabajo nombre de usuario: bolsa contraseña: trabajo
 
 1. Nos iremos a dominio/BolsaTrabajo/Instalacion y rellenaremos los campos
 usuario = usuario de la base de datos con los todos los privilegios en la base de datos
