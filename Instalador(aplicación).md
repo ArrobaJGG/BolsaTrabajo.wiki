@@ -11,3 +11,4 @@ usuario del correo con el que quieres que se envie
 contraseña
 y servidor del correo
 ![](http://farm3.staticflickr.com/2270/32647142170_d655afcbd0_b.jpg)
+*y despues poner BolsaTrabajo/test/llenar_base_datos_test*
